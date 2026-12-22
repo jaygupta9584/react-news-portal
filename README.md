@@ -150,9 +150,9 @@ The main objective of this project is to strengthen React.js knowledge through p
 
 ## 👨‍💻 Author
 
-**Your Name**
+**Jay Prakash Gupta**
 
-GitHub: https://github.com/YOUR_USERNAME
+GitHub: https://github.com/jaygupta9584
 
 ---
 
